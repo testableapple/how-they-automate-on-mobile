@@ -692,6 +692,13 @@
 </details>
 
 <details>
+  <summary>Garage Eight</summary>
+
+* [How we made mobile releases more predictable without losing delivery speed](https://habr.com/ru/companies/garage8/articles/1095262/), 2026
+
+</details>
+
+<details>
   <summary>Generali Insurance</summary>
 
 * [How we achieved 20% faster build times](https://bitrise.io/customer-stories/generali), 2025
