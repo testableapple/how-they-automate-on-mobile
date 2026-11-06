@@ -768,6 +768,9 @@
 * [App Modularisation at Scale](https://engineering.grab.com/app-modularisation-at-scale), 2021
 * [How we improved our iOS CI infrastructure with observability tools](https://engineering.grab.com/iOS-CI-infrastructure-with-observability-tools), 2023
 * [Android App Size at Scale with Project Bonsai](https://engineering.grab.com/project-bonsai), 2024
+* [Enabling R8 optimization at scale with AI-assisted debugging](https://engineering.grab.com/r8-optimization-at-scale-with-ai-assisted-debugging), 2026
+* [Scaling developer experience: How we improved Android Studio in a large monorepo](https://engineering.grab.com/how-we-improved-android-studio-in-large-monorepo), 2026
+* [App stability at scale with a layered defense](https://engineering.grab.com/app-stability-at-scale-with-a-layered-defense), 2026
 
 </details>
 
