@@ -1391,6 +1391,13 @@
 </details>
 
 <details>
+  <summary>Salesforce</summary>
+
+* [How AI Learned to Investigate Mobile Build Failures Like an Experienced Support Engineer](https://engineering.salesforce.com/how-ai-learned-to-investigate-mobile-build-failures-like-an-experienced-support-engineer/), 2026
+
+</details>
+
+<details>
   <summary>Shazam</summary>
 
 * [Keeping 100+ million users happy: how we test Shazam on Android](https://www.youtube.com/watch?v=xgjYSf8pjVg), 2014
