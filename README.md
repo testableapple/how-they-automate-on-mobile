@@ -1568,6 +1568,13 @@
 </details>
 
 <details>
+  <summary>Sovcombank</summary>
+
+* [Mobile testing in 2026: from origins to trends](https://habr.com/ru/companies/sovcombank_technologies/articles/1053818/), 2026
+
+</details>
+
+<details>
   <summary>Spotify</summary>
 
 * [Shaving off 50% waiting time from the iOS Edit-Build-Test cycle](https://engineering.atspotify.com/2013/11/shaving-off-time-from-the-ios-edit-build-test-cycle/), 2013
