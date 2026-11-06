@@ -1208,6 +1208,14 @@
 </details>
 
 <details>
+  <summary>Ozon</summary>
+
+* [QA release process: from routine to automation](https://habr.com/ru/companies/ozontech/articles/1059114/), 2026
+* [JS injection for iOS tests: making WKWebView and XCTest work together](https://habr.com/ru/companies/ozonbank/articles/1016596/), 2026
+
+</details>
+
+<details>
   <summary>PagerDuty</summary>
 
 * [Improving PagerDuty’s Automated iOS Builds](https://www.pagerduty.com/eng/improving-pagerdutys-automated-ios-builds/), 2017
