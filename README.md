@@ -1780,6 +1780,13 @@
 </details>
 
 <details>
+  <summary>Trivago</summary>
+
+* [How a Learning Project Became Our Modern Mobile Test Framework](https://tech.trivago.com/post/2026-02-18-how-a-learning-project-became-our-modern-mobile-test-framework), 2026
+
+</details>
+
+<details>
   <summary>Tuist</summary>
 
 * [How Tuist migrated from GitHub Actions to Codemagic for faster and more reliable CI](https://blog.codemagic.io/how-tuist-migrated-from-github-actions-to-codemagic-for-faster-and-more-reliable-ci/), 2024
