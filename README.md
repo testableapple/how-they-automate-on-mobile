@@ -384,6 +384,14 @@
 </details>
 
 <details>
+  <summary>Cian</summary>
+
+* [Speeding up app checks with impact analysis, part 3: UI tests](https://habr.com/ru/companies/cian/articles/1056516/), 2026
+* [How we taught XCUITest to tap controls 136 levels deep](https://habr.com/ru/companies/cian/articles/1071034/), 2026
+
+</details>
+
+<details>
   <summary>Circle K</summary>
 
 * [Testing strategy](https://github.com/MobileNativeFoundation/discussions/discussions/6#discussioncomment-428670), 2021
