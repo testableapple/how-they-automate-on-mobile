@@ -691,6 +691,13 @@
 </details>
 
 <details>
+  <summary>Getir</summary>
+
+* [Maestro at Scale: Architecting a Deterministic Mobile Test Platform](https://medium.com/getir/maestro-at-scale-architecting-a-deterministic-mobile-test-platform-0298b012f7a8), 2026
+
+</details>
+
+<details>
   <summary>GetYourGuide</summary>
 
 * [GetYourGuide x Bitrise](https://bitrise.io/customer-stories/getyourguide), 2025
