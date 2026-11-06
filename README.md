@@ -901,6 +901,13 @@
 </details>
 
 <details>
+  <summary>Kasikornbank</summary>
+
+* [Antigravity on the Night Shift: Automating Mobile Integration Tests and Auto-Fixing PRs](https://medium.com/kbtg-life/antigravity-on-the-night-shift-automating-mobile-integration-tests-and-auto-fixing-prs-246c528276a1), 2026
+
+</details>
+
+<details>
   <summary>Kaspersky</summary>
 
 * [Android UI and Snapshot Testing Experience](https://android-ui-testing.github.io/Cookbook/adoption/companies_experience/#kaspersky), 2021
