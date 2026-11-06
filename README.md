@@ -22,6 +22,13 @@
   <br>
 
 <details>
+  <summary>2GIS</summary>
+
+* [Field drives in QA: hunting geolocation anomalies in the city](https://habr.com/ru/companies/2gis/articles/1056942/), 2026
+
+</details>
+
+<details>
   <summary>Adobe</summary>
 
 * [Automate and Speed Up iOS Builds with Xcode Server](https://blog.developer.adobe.com/automate-ios-builds-using-xcode-server-2e7effa8d2ef), 2021
