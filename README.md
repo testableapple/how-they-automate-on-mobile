@@ -293,6 +293,14 @@
 </details>
 
 <details>
+  <summary>Callstack</summary>
+
+* [Agentic Mobile Testing With e2e and agent-device](https://www.callstack.com/blog/agentic-mobile-testing-with-e2e-and-agent-device), 2026
+* [How AI Agents Can Cut Manual QA by 30%](https://www.callstack.com/blog/how-ai-agents-can-cut-manual-qa-by-30), 2026
+
+</details>
+
+<details>
   <summary>Camelot Lottery Solutions</summary>
 
 * [Optimizing build times and efficiency](https://bitrise.io/customer-stories/camelot), 2025
