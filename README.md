@@ -1964,6 +1964,13 @@
 </details>
 
 <details>
+  <summary>Wildberries</summary>
+
+* [Testing layout on Android](https://habr.com/ru/companies/rwb/articles/1048628/), 2026
+
+</details>
+
+<details>
   <summary>Wise</summary>
 
 * [Wise x Bitrise](https://bitrise.io/customer-stories/transferwise), 2025
