@@ -1650,6 +1650,9 @@
 * [Targeted Code Coverage Reports for Android Continuous Builds](https://medium.com/thumbtack-engineering/targeted-code-coverage-reports-for-android-continuous-builds-d29a156e7071), 2019
 * [Using Android Screenshot Tests to Verify View Correctness](https://medium.com/thumbtack-engineering/using-android-screenshot-tests-to-verify-view-correctness-74aaef74f17d), 2020
 * [Automating Integration Tests to Ensure Android App Quality](https://medium.com/thumbtack-engineering/automating-integration-tests-to-ensure-android-app-quality-a7012862a6ff), 2021
+* [Headless Screenshot Testing in Thumbtack's Android Apps](https://medium.com/thumbtack-engineering/headless-screenshot-testing-in-thumbtacks-android-apps-c6254f229a97), 2026
+* [Leveraging AI to build a faster iOS CI system](https://medium.com/thumbtack-engineering/leveraging-ai-to-build-a-faster-ios-ci-system-75ec9ceee892), 2026
+* [How we moved 1,500 Android screenshot tests to Roborazzi](https://medium.com/thumbtack-engineering/how-we-moved-1-500-android-screenshot-tests-to-roborazzi-9a5247d61340), 2026
 
 </details>
 
