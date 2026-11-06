@@ -1588,6 +1588,14 @@
 </details>
 
 <details>
+  <summary>T-Bank</summary>
+
+* [AI agent instead of manual regression: architecture, metrics, insights](https://habr.com/ru/companies/tbank/articles/1081416/), 2026
+* [We taught an agent to write tests the way our team does](https://habr.com/ru/companies/tbank/articles/1091898/), 2026
+
+</details>
+
+<details>
   <summary>TAG Heuer</summary>
 
 * [Better test coverage & QA processes](https://bitrise.io/customer-stories/tag-heuer), 2025
