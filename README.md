@@ -833,6 +833,8 @@
 * [Android UI Testing Experience](https://android-ui-testing.github.io/Cookbook/adoption/companies_experience/#headhunter-hhru), 2021
 * [Automating the release process](https://medium.com/hh-ru/automating-the-release-process-af8f97edc7bc), 2022
 * [Quality assurance for mobile development at hh.ru](https://medium.com/hh-ru/quality-assurance-for-mobile-development-at-hh-ru-b9683e63414f), 2022
+* [How an AI agent runs the full mobile testing cycle at hh.ru](https://habr.com/ru/companies/hh/articles/1083878/), 2026
+* [From commit to release: hh.ru iOS infrastructure](https://habr.com/ru/companies/hh/articles/1103170/), 2026
 
 </details>
 
