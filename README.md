@@ -1895,6 +1895,14 @@
 </details>
 
 <details>
+  <summary>Wealthfront</summary>
+
+* [XcodeGen and the quest to modularize the Wealthfront iOS app](https://eng.wealthfront.com/2026/03/02/xcodegen-and-the-quest-to-modularize-the-wealthfront-ios-app/), 2026
+* [Tuning Android build nodes for maximum throughput](https://eng.wealthfront.com/2026/06/25/tuning-android-build-nodes-for-maximum-throughput/), 2026
+
+</details>
+
+<details>
   <summary>WeTransfer</summary>
 
 * [Inside WeTransfer’s App Testing Process with Antoine van der Lee](https://semaphoreci.com/blog/inside-wetransfer-testing-process), 2019
