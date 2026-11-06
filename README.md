@@ -1761,6 +1761,8 @@
 * [How Do We Automate Testing of Clickstream Analytics Events on Dolap iOS App?](https://medium.com/trendyol-tech/how-do-we-automate-testing-of-clickstream-analytics-events-on-dolap-ios-app-8804fa9e2777), 2024
 * [Power of working together: Dolap Dev-In-Test Team](https://medium.com/trendyol-tech/power-of-working-together-dolap-dev-in-test-team-b023a37198fe), 2025
 * [How Trendyol Achieved 70% Faster Build Time with iOS App Revamp](https://www.youtube.com/watch?v=Rs7ts2oF9YU), 2025
+* [The Scroll Problem in iOS UI Tests and How XCScrollHelper Solves It](https://medium.com/trendyol-tech/the-scroll-problem-in-ios-ui-tests-and-how-xcscrollhelper-solves-it-3bfe5d6f072c), 2026
+* [How We Built a Virtual Device Farm for Android E2E Tests](https://medium.com/trendyol-tech/how-we-built-a-virtual-device-farm-for-android-e2e-tests-7cd09fdb6513), 2026
 
 </details>
 
