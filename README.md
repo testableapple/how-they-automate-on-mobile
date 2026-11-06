@@ -1443,6 +1443,13 @@
 </details>
 
 <details>
+  <summary>Selectel</summary>
+
+* [Economics of owning a mobile device farm](https://habr.com/ru/companies/selectel/articles/1079224/), 2026
+
+</details>
+
+<details>
   <summary>Shazam</summary>
 
 * [Keeping 100+ million users happy: how we test Shazam on Android](https://www.youtube.com/watch?v=xgjYSf8pjVg), 2014
